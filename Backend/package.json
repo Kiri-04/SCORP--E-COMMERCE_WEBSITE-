@@ -1,0 +1,29 @@
+{
+  "name": "Backend",
+  "version": "1.0.0",
+  "main": "routes/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node routes/server.js",
+    "dev": "node --watch routes/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.21.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "multer": "^2.4.0",
+    "react-toastify": "^11.1.0",
+    "stripe": "^23.4.0",
+    "validator": "^13.15.35"
+  }
+}

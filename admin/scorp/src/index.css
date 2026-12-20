@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+*{
+  font-family:Outfit;
+}
+
+select,input,textarea{
+  border: 1px solid #C586A5;
+  outline-color: #C586A5;
+  border-radius: 4px;
+}
+
+
+.active {
+  background-color: #ffebf5;
+  color: #C586A5;
+}
