@@ -4,7 +4,7 @@ import { useParams } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
 import { assets, logos } from "../assets/assets";
 
-import RelatedProducts from "../components/RelatedProducts";
+import RelatedProducts from "../components/Relatedproducts.jsx";
 
 const Product = () => {
   const { productId } = useParams();
